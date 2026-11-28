@@ -1,0 +1,324 @@
+/* ---- VARIABLES ---- */ 
+.fiebre  {
+    --cabecera: #1e1f22;
+    --cuerpo: #313338;
+    --burbuja-izq: #383a40;
+    --burbuja-der: #3b3f55;
+    --fijado: #2b2d31;
+    --acento: #8b9cff;
+    --texto: #dbdee1;
+    --texto-secundario: #949ba4;
+    --borde: rgba(255,255,255,.08);
+    --borde-suave: rgba(255,255,255,.12);
+    --texto-cabecera: #f2f3f5;
+    --etiqueta-fondo: rgba(139,156,255,.16);
+    --imagen-fondo: #3b3f55;
+    width: 500px;
+    margin: 0 auto 18px;
+    border-radius: 6px;
+    overflow: hidden;
+    font: 14px 'Nunito',sans-serif;
+}
+
+/* ---- MODO DÍA ---- */ 
+body.light-mode .fiebre  {
+    --cabecera: #0f766e;
+    --cuerpo: #e7ded2;
+    --burbuja-izq: #fff;
+    --burbuja-der: #d9fdd3;
+    --fijado: #fffdf8;
+    --acento: #0f766e;
+    --texto: #1f2933;
+    --texto-secundario: #667781;
+    --borde: rgba(0,0,0,.1);
+    --borde-suave: rgba(0,0,0,.1);
+    --texto-cabecera: #fff;
+    --etiqueta-fondo: rgba(255,255,255,.18);
+    --imagen-fondo: #99d5c9;
+    --credito-texto: #d7f0ec;
+    --credito-enlace: #fffdf8;
+}
+
+.fiebre *  {
+    box-sizing: border-box 
+}
+
+/* ---- CABECERA ---- */ 
+.fiebre-cab  {
+    padding: 14px;
+    background: var(--cabecera);
+    color: var(--texto-cabecera);
+}
+
+.fiebre-titulo  {
+    margin: 0;
+    font: 600 28px 'SUSE Mono',sans-serif;
+    text-align: center;
+}
+
+.fiebre-datos  {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    margin-top: 9px;
+    font: 500 12px 'Poppins',sans-serif;
+}
+
+.fiebre-datos span  {
+    padding: 3px 10px;
+    border-radius: 4px;
+    background: var(--etiqueta-fondo);
+}
+
+.fiebre-img  {
+    flex: none;
+    width: 100px;
+    height: 100px;
+    border: 2px solid rgba(255,255,255,.45);
+    border-radius: 50%;
+    background: var(--imagen-fondo) center/cover;
+}
+
+.fiebre-user  {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin: 6px 0 0;
+    text-align: left;
+    font-size: 13px;
+    font-style: italic;
+    opacity: .85;
+}
+
+/* ---- CUERPO ---- */ 
+.fiebre-cuerpo  {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 0 14px 14px;
+    background: var(--cuerpo);
+}
+
+.fiebre-sec  {
+    margin: 2px;
+    color: var(--texto-secundario);
+    font: 600 11px 'Poppins',sans-serif;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+}
+
+.fiebre-fijado, .fiebre-fijado-redondo  {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 14px;
+    border-bottom: 1px solid var(--borde);
+    background: var(--fijado);
+    color: var(--texto);
+    font: 500 12.5px 'Poppins',sans-serif;
+}
+
+.fiebre-fijado  {
+    margin: 0 -14px;
+}
+
+.fiebre-fijado-redondo  {
+    align-self: center;
+    width: 80%;
+    margin: 5px 0 0 -14px;
+    border-radius: 24px;
+}
+
+.fiebre-fijado i, .fiebre-fijado-redondo i  {
+    margin: 0;
+    font-size: 15px;
+    transform: rotate(30deg);
+}
+
+.fiebre-fijado i, .fiebre-fijado .fiebre-etiqueta, .fiebre-fijado-redondo i, .fiebre-fijado-redondo .fiebre-etiqueta  {
+    color: var(--acento);
+}
+
+.fiebre-fijado .fiebre-etiqueta, .fiebre-fijado-redondo .fiebre-etiqueta  {
+    display: block;
+    font: 600 10px 'Poppins',sans-serif;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+}
+
+.fiebre-fijado span+span::before, .fiebre-fijado-redondo span+span::before  {
+    content: '·';
+    margin: 0 8px;
+    opacity: .6;
+}
+
+/* ---- MENSAJES ---- */ 
+.fiebre-msg, .fiebre-pj  {
+    color: var(--texto);
+}
+
+.fiebre-msg  {
+    width: 100%;
+    margin: 0;
+    padding: 12px 14px;
+}
+
+.fiebre-msg.izq, .fiebre-pj  {
+    align-self: flex-start;
+    border-radius: 20px 20px 20px 0;
+    background: var(--burbuja-izq);
+}
+
+.fiebre-msg, .fiebre-pj:nth-child(even)  {
+    align-self: flex-end;
+    border-radius: 20px 20px 0 20px;
+    background: var(--burbuja-der);
+}
+
+/* ---- PERSONAJES ---- */ 
+.fiebre-pjs  {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.fiebre-pj  {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    width: 94%;
+    padding: 12px 12px 0;
+}
+
+.fiebre-pj:nth-child(even)  {
+    flex-direction: row-reverse;
+}
+
+.fiebre-pj>:last-child  {
+    flex: 1;
+    min-width: 0;
+}
+
+.fiebre-pj .fiebre-img  {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+}
+
+.fiebre-pj b  {
+    display: block;
+    margin-bottom: 4px;
+    font: 600 18px 'Poppins',sans-serif;
+}
+
+.fiebre-pj .fiebre-pj-datos  {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px 12px;
+    margin: 0;
+    font: 500 12px 'Poppins',sans-serif;
+}
+
+.fiebre-pj::after  {
+    content: 'Guardar contacto';
+    flex: 100%;
+    padding: 10px 0;
+    border-top: 1px solid var(--borde-suave);
+    color: var(--acento);
+    font: 600 13px 'Poppins',sans-serif;
+    text-align: center;
+}
+
+/* ---- CRÉDITOS ---- */ 
+.fiebre-credito  {
+    padding: 8px 14px;
+    background: var(--cabecera);
+    color: var(--texto-secundario);
+    font: 11px 'Nunito',sans-serif;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.fiebre-credito a  {
+    color: var(--acento);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+body.light-mode .fiebre-credito  {
+    color: var(--credito-texto);
+}
+
+body.light-mode .fiebre-credito a  {
+    color: var(--credito-enlace);
+}
+
+/* ---- ICONOS ---- */ 
+.fiebre-fijado i, .fiebre-datos i, .fiebre-pj i  {
+    margin-right: 6px;
+    opacity: .85;
+}
+
+/* ---- QUOTE: RESPONDER A MENSAJE ---- */ 
+.fiebre-msg blockquote  {
+    margin-bottom: 8px;
+    padding: 6px 10px;
+    border: 0;
+    border-left: 3px solid var(--acento) !important;
+    border-radius: 4px;
+    background: rgba(128,128,128,.2);
+    font-size: 12.5px;
+}
+
+.fiebre-msg blockquote cite  {
+    display: block;
+    border-bottom: none;
+    color: var(--acento);
+    font: 600 12px 'Poppins',sans-serif;
+}
+
+/* ---- HIDE: UNA SOLA VISUALIZACIÓN ---- */ 
+.fiebre-msg dl.hidecode  {
+    position: relative;
+    margin: 0 0 8px;
+    padding: 8px 10px 8px 46px;
+    border: 1px dashed currentColor;
+    border-radius: 6px;
+}
+
+.fiebre-msg dl.hidecode::before  {
+    content: '1';
+    position: absolute;
+    top: 50%;
+    left: 10px;
+    display: grid;
+    place-items: center;
+    width: 26px;
+    height: 26px;
+    border: 1.5px dashed currentColor;
+    border-radius: 50%;
+    background: none;
+    transform: translateY(-50%);
+    font: 600 11px 'Poppins',sans-serif;
+}
+
+.fiebre-msg dl.hidecode dt::before  {
+    content: 'Mensaje de una sola visualización';
+    display: block;
+    font: 600 10px 'Poppins',sans-serif;
+    font-style: normal;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    opacity: .75;
+}
+
+.fiebre-msg dl.hidecode dd  {
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: none;
+    overflow: visible;
+}
