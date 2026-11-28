@@ -15,7 +15,7 @@
     background-image: url(https://i.imgur.com/sQcGgrM.png);
     background-repeat: repeat-y;
 }
-.khlight-header{
+.khlight-headerpost1{
     position: relative;
     height: 320px;
     background-image: url(https://i.imgur.com/jNIftz2.png);
@@ -31,7 +31,7 @@
 .khlight-postchara-img{
     width: 150px;
     height: 150px;
-    margin-top: -65px;
+    margin-top: -105px;
     border-radius: 50%;
     border: 1px solid var(--lightgray);
     outline: 1px solid var(--lightgray);
