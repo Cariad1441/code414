@@ -275,6 +275,7 @@ body.light-mode .fiebre-credito a  {
 
 .fiebre-msg blockquote cite  {
     display: block;
+    margin-bottom: 0;
     border-bottom: none;
     color: var(--acento);
     font: 600 12px 'Poppins',sans-serif;
