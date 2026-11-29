@@ -1,5 +1,4 @@
  @import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,600;1,400&family=Poppins:wght@400;500;600&display=swap');
- @import url('https://fonts.googleapis.com/css2?family=SUSE+Mono:wght@100;200;300;400;500;600;700;800&display=swap');
 /* ---- VARIABLES ---- */ 
 .fiebre  {
     --cabecera: #1e1f22;
@@ -54,7 +53,7 @@ body.light-mode .fiebre  {
 
 .fiebre-titulo  {
     margin: 0;
-    font: 600 28px 'SUSE Mono',sans-serif;
+    font: 600 28px 'Nunito',sans-serif;
     text-align: center;
 }
 
@@ -323,4 +322,60 @@ body.light-mode .fiebre-credito a  {
     border: 0;
     background: none;
     overflow: visible;
+}
+
+/* ---- CRONOLOGÍA ---- */
+.fiebre-cron { 
+    max-height: 260px; 
+    overflow-y: auto; 
+    scrollbar-width: thin; 
+    counter-reset: cap; 
+}
+
+.fiebre-cron-fechas { 
+    display: flex; 
+    flex-direction: 
+    column; gap: 6px; 
+}
+
+.fiebre-cron-dia { 
+    align-self: center; 
+    margin-top: 6px; 
+    padding: 3px 10px; 
+    border-radius: 8px; 
+    background: var(--fijado); 
+    color: var(--texto-secundario); 
+    font: 500 11px 'Poppins',sans-serif; 
+    letter-spacing: .05em; 
+    text-transform: uppercase; 
+}
+
+.fiebre-cron-msg { 
+    align-self: flex-start; 
+    max-width: 90%; 
+    padding: 10px 15px; 
+    border-radius: 20px 20px 20px 0; 
+    background: var(--burbuja-izq); 
+    color: var(--texto); 
+    text-decoration: none; 
+    counter-increment: cap; 
+}
+
+.fiebre-cron-msg:nth-of-type(even) { 
+    align-self: flex-end; 
+    border-radius: 20px 20px 0 20px; 
+    background: var(--burbuja-der); 
+}
+
+.fiebre-cron-msg .fiebre-cron-titulo { 
+    font: 600 13px 'Poppins', sans-serif; 
+}
+
+.fiebre-cron-msg .fiebre-cron-titulo::before { 
+    content: 'Capítulo ' counter(cap) ': '; 
+}
+
+.fiebre-cron-msg .fiebre-cron-resumen {
+    color: var(--texto-secundario);
+    font: 12px 'Nunito',sans-serif; 
 }
