@@ -109,7 +109,7 @@ body.light-mode .fiebre  {
     text-transform: uppercase;
 }
 
-.fiebre-fijado, .fiebre-fijado-redondo  {
+.fiebre-fijado  {
     display: flex;
     align-items: center;
     gap: 12px;
@@ -124,31 +124,24 @@ body.light-mode .fiebre  {
     margin: 0 -14px;
 }
 
-.fiebre-fijado-redondo  {
-    align-self: center;
-    width: 80%;
-    margin: 5px 0 0 -14px;
-    border-radius: 24px;
-}
-
-.fiebre-fijado i, .fiebre-fijado-redondo i  {
+.fiebre-fijado i {
     margin: 0;
     font-size: 15px;
     transform: rotate(30deg);
 }
 
-.fiebre-fijado i, .fiebre-fijado .fiebre-etiqueta, .fiebre-fijado-redondo i, .fiebre-fijado-redondo .fiebre-etiqueta  {
+.fiebre-fijado i, .fiebre-fijado .fiebre-etiqueta  {
     color: var(--acento);
 }
 
-.fiebre-fijado .fiebre-etiqueta, .fiebre-fijado-redondo .fiebre-etiqueta  {
+.fiebre-fijado .fiebre-etiqueta {
     display: block;
     font: 600 10px 'Poppins',sans-serif;
     letter-spacing: .08em;
     text-transform: uppercase;
 }
 
-.fiebre-fijado span+span::before, .fiebre-fijado-redondo span+span::before  {
+.fiebre-fijado span+span::before  {
     content: '·';
     margin: 0 8px;
     opacity: .6;
@@ -369,7 +362,8 @@ body.light-mode .fiebre-credito a  {
 }
 
 .fiebre-cron-msg .fiebre-cron-titulo { 
-    font: 600 13px 'Poppins', sans-serif; 
+    font: 600 13px 'Poppins', sans-serif;
+    color: var(--acento);
 }
 
 .fiebre-cron-msg .fiebre-cron-titulo::before { 
