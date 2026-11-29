@@ -13,12 +13,13 @@
     --borde-suave: rgba(255,255,255,.12);
     --texto-cabecera: #f2f3f5;
     --etiqueta-fondo: rgba(139,156,255,.16);
-    --imagen-fondo: #3b3f55;
+    --font1: 'Nunito';
+    --font2: 'Poppins';
     width: 500px;
     margin: 0 auto 18px;
     border-radius: 6px;
     overflow: hidden;
-    font: 14px 'Nunito',sans-serif;
+    font: 14px var(--font1),sans-serif;
 }
 
 /* ---- MODO DÍA ---- */ 
@@ -35,7 +36,6 @@ body.light-mode .fiebre  {
     --borde-suave: rgba(0,0,0,.1);
     --texto-cabecera: #fff;
     --etiqueta-fondo: rgba(255,255,255,.18);
-    --imagen-fondo: #99d5c9;
     --credito-texto: #d7f0ec;
     --credito-enlace: #fffdf8;
 }
@@ -53,7 +53,7 @@ body.light-mode .fiebre  {
 
 .fiebre-titulo  {
     margin: 0;
-    font: 600 28px 'Nunito',sans-serif;
+    font: 600 28px var(--font1),sans-serif;
     text-align: center;
 }
 
@@ -63,7 +63,7 @@ body.light-mode .fiebre  {
     justify-content: center;
     gap: 6px;
     margin-top: 9px;
-    font: 500 12px 'Poppins',sans-serif;
+    font: 500 12px var(--font2),sans-serif;
 }
 
 .fiebre-datos span  {
@@ -78,7 +78,7 @@ body.light-mode .fiebre  {
     height: 100px;
     border: 2px solid rgba(255,255,255,.45);
     border-radius: 50%;
-    background: var(--imagen-fondo) center/cover;
+    background: center/cover;
 }
 
 .fiebre-user  {
@@ -104,7 +104,7 @@ body.light-mode .fiebre  {
 .fiebre-sec  {
     margin: 2px;
     color: var(--texto-secundario);
-    font: 600 11px 'Poppins',sans-serif;
+    font: 600 11px var(--font2),sans-serif;
     letter-spacing: .1em;
     text-transform: uppercase;
 }
@@ -117,7 +117,7 @@ body.light-mode .fiebre  {
     border-bottom: 1px solid var(--borde);
     background: var(--fijado);
     color: var(--texto);
-    font: 500 12.5px 'Poppins',sans-serif;
+    font: 500 12.5px var(--font2),sans-serif;
 }
 
 .fiebre-fijado  {
@@ -136,7 +136,7 @@ body.light-mode .fiebre  {
 
 .fiebre-fijado .fiebre-etiqueta {
     display: block;
-    font: 600 10px 'Poppins',sans-serif;
+    font: 600 10px var(--font2),sans-serif;
     letter-spacing: .08em;
     text-transform: uppercase;
 }
@@ -204,7 +204,7 @@ body.light-mode .fiebre  {
 .fiebre-pj b  {
     display: block;
     margin-bottom: 4px;
-    font: 600 18px 'Poppins',sans-serif;
+    font: 600 18px var(--font2),sans-serif;
 }
 
 .fiebre-pj .fiebre-pj-datos  {
@@ -212,7 +212,7 @@ body.light-mode .fiebre  {
     grid-template-columns: 1fr 1fr;
     gap: 2px 12px;
     margin: 0;
-    font: 500 12px 'Poppins',sans-serif;
+    font: 500 12px var(--font2),sans-serif;
 }
 
 .fiebre-pj::after  {
@@ -221,7 +221,7 @@ body.light-mode .fiebre  {
     padding: 10px 0;
     border-top: 1px solid var(--borde-suave);
     color: var(--acento);
-    font: 600 13px 'Poppins',sans-serif;
+    font: 600 13px var(--font2),sans-serif;
     text-align: center;
 }
 
@@ -230,7 +230,7 @@ body.light-mode .fiebre  {
     padding: 8px 14px;
     background: var(--cabecera);
     color: var(--texto-secundario);
-    font: 11px 'Nunito',sans-serif;
+    font: 11px var(--font1),sans-serif;
     text-align: center;
     text-transform: uppercase;
 }
@@ -271,7 +271,7 @@ body.light-mode .fiebre-credito a  {
     margin-bottom: 0;
     border-bottom: none;
     color: var(--acento);
-    font: 600 12px 'Poppins',sans-serif;
+    font: 600 12px var(--font2),sans-serif;
 }
 
 /* ---- HIDE: UNA SOLA VISUALIZACIÓN ---- */ 
@@ -296,13 +296,13 @@ body.light-mode .fiebre-credito a  {
     border-radius: 50%;
     background: none;
     transform: translateY(-50%);
-    font: 600 11px 'Poppins',sans-serif;
+    font: 600 11px var(--font2),sans-serif;
 }
 
 .fiebre-msg dl.hidecode dt::before  {
     content: 'Mensaje de una sola visualización';
     display: block;
-    font: 600 10px 'Poppins',sans-serif;
+    font: 600 10px var(--font2),sans-serif;
     font-style: normal;
     letter-spacing: .06em;
     text-transform: uppercase;
@@ -339,7 +339,7 @@ body.light-mode .fiebre-credito a  {
     border-radius: 8px; 
     background: var(--fijado); 
     color: var(--texto-secundario); 
-    font: 500 11px 'Poppins',sans-serif; 
+    font: 500 11px var(--font2),sans-serif; 
     letter-spacing: .05em; 
     text-transform: uppercase; 
 }
@@ -362,7 +362,7 @@ body.light-mode .fiebre-credito a  {
 }
 
 .fiebre-cron-msg .fiebre-cron-titulo { 
-    font: 600 13px 'Poppins', sans-serif;
+    font: 600 13px var(--font2), sans-serif;
     color: var(--acento);
 }
 
@@ -372,5 +372,5 @@ body.light-mode .fiebre-credito a  {
 
 .fiebre-cron-msg .fiebre-cron-resumen {
     color: var(--texto-secundario);
-    font: 12px 'Nunito',sans-serif; 
+    font: 12px var(--font1),sans-serif; 
 }
