@@ -155,7 +155,8 @@ body.light-mode .fiebre  {
 .fiebre-msg  {
     width: 100%;
     margin: 0;
-    padding: 12px 14px;
+    padding: 12px 22px;
+    text-align: justify;
 }
 
 .fiebre-msg.izq, .fiebre-pj  {
