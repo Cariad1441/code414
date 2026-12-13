@@ -1,16 +1,16 @@
 @font-face {
-  font-family: 'kh-icons';
-  src:  url('fonts/kh-icons.eot?bm6gb4');
-  src:  url('fonts/kh-icons.eot?bm6gb4#iefix') format('embedded-opentype'),
-    url('fonts/kh-icons.ttf?bm6gb4') format('truetype'),
-    url('fonts/kh-icons.woff?bm6gb4') format('woff'),
-    url('fonts/kh-icons.svg?bm6gb4#kh-icons') format('svg');
+  font-family: 'tlou-icons';
+  src:  url('fonts/tlou-icons.eot?bm6gb4');
+  src:  url('fonts/tlou-icons.eot?bm6gb4#iefix') format('embedded-opentype'),
+    url('fonts/tlou-icons.ttf?bm6gb4') format('truetype'),
+    url('fonts/tlou-icons.woff?bm6gb4') format('woff'),
+    url('fonts/tlou-icons.svg?bm6gb4#kh-icons') format('svg');
   font-weight: normal;
   font-style: normal;
   font-display: block;
 }
 
-.kh {
+.tlou {
   /* use !important to prevent issues with browser extensions that change fonts */
   font-family: 'kh-icons' !important;
   speak: never;
@@ -25,24 +25,24 @@
   -moz-osx-font-smoothing: grayscale;
 }
 
-.kh-cazadores:before {
+.tlou-cazadores:before {
   content: "\e910";
 }
-.kh-fedra:before {
+.tlou-fedra:before {
   content: "\e911";
 }
-.kh-lobos-1:before {
+.tlou-lobos-1:before {
   content: "\e912";
 }
-.kh-lobos-2:before {
+.tlou-lobos-2:before {
   content: "\e913";
 }
-.kh-luciernagas:before {
+.tlou-luciernagas:before {
   content: "\e914";
 }
-.kh-serafitas:before {
+.tlou-serafitas:before {
   content: "\e915";
 }
-.kh-viboras:before {
+.tlou-viboras:before {
   content: "\e916";
 }
